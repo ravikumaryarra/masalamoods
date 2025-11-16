@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+/* ------------------------------------------
+   1) Global Theme Variables
+-------------------------------------------*/
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --mm-bg: #fff7ed;               /* Soft cream */
+  --mm-text: #1c1c1c;             /* Dark readable text */
+  --mm-accent: #e9a13b;           /* Warm golden */
+  --mm-accent-light: #f4c542;
+  --mm-rose: #da4167;             /* Pinkish highlight */
+}
+
+/* Dark mode fallback (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* Tailwind CSS inline theme bindings */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ------------------------------------------
+   2) Base Body Styling
+-------------------------------------------*/
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Full-page background image */
+  background-image: url("/backgrounds/full-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  position: relative;
+}
+
+/* ------------------------------------------
+   3) Improved Matte + Cinematic Overlay
+-------------------------------------------*/
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  /* Stronger matte overlay for READABILITY */
+  background: rgba(255, 247, 237, 0.40); /* Increase to 0.40 */
+  backdrop-filter: blur(6px);            /* stronger blur = readable */
+
+  z-index: -2;
+}
+
+/* Subtle film-light radial overlay */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 247, 237, 0.35), /* stronger glow */
+    rgba(0, 0, 0, 0.00) 70%
+  );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* ------------------------------------------
+   4) Reusable Glass Card Utility
+-------------------------------------------*/
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 1.2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ------------------------------------------
+   5) Global Badge Style 
+-------------------------------------------*/
+.badge {
+  @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold;
+
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+/* ------------------------------------------
+   6) Simple Fade Animation
+-------------------------------------------*/
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+
+/* === MASALAMOODS GLOBAL SECTION HEADINGS === */
+.mm-section-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* 12px */
+  margin-bottom: 1rem;
+}
+
+.mm-section-title-accent {
+  width: 6px;
+  height: 28px;
+  background: var(--mm-accent-light);
+  border-radius: 999px;
+}
+
+.mm-section-title {
+  font-size: 1.5rem;       /* text-2xl */
+  font-weight: 800;        /* font-extrabold */
+  color: var(--mm-text);
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+}
+
+/* Sparkle effect */
+.sparkle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/textures/film-grain.png"), radial-gradient(circle, rgba(255,255,255,0.35) 1px, transparent 1px);
+  background-size: cover, 3px 3px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.sparkle:hover::before {
+  opacity: 0.25;
+}

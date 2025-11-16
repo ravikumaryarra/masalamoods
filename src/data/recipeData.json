@@ -1,0 +1,259 @@
+[
+  {
+    "slug": "pesarattu",
+    "name": "Pesarattu",
+    "state": "andhra-pradesh",
+    "difficulty": "Easy",
+    "time": "20 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/pesarattu.jpg",
+    "shortDescription": "A nutritious green gram dosa from Andhra Pradesh, crisp on the outside and soft inside.",
+    "longDescription": "Pesarattu is one of Andhra Pradesh’s most loved breakfast delicacies. Made from whole green gram, it is naturally high in protein and requires no fermentation. The dosa is thin, slightly earthy in flavour and beautifully crisp. It is traditionally served with ginger chutney or a filling of upma.",
+    "ingredients": [
+      "1 cup whole green gram (moong dal)",
+      "2 tbsp rice (optional, for crispiness)",
+      "2 green chillies",
+      "1 inch ginger",
+      "½ cup chopped onions",
+      "1 tsp cumin seeds",
+      "Salt to taste",
+      "Oil for roasting"
+    ],
+    "steps": [
+      "Soak green gram (and rice if using) for 4–5 hours.",
+      "Grind it into a smooth batter along with ginger and green chillies.",
+      "Add salt and cumin seeds. Mix well.",
+      "Heat a dosa tawa and pour a ladle of batter.",
+      "Spread into a thin circle and sprinkle onions over it.",
+      "Drizzle oil around edges and cook until crisp.",
+      "Fold and serve hot with ginger chutney or upma."
+    ],
+    "seoKeywords": ["Andhra pesarattu recipe", "green gram dosa", "Telugu breakfast recipes"],
+    "specialNotes": "Adding rice to the batter increases crispiness."
+  },
+
+  {
+    "slug": "masor-tenga",
+    "name": "Masor Tenga",
+    "state": "assam",
+    "difficulty": "Medium",
+    "time": "35 mins",
+    "type": "Non-Veg",
+    "image": "/recipes/masortenga.jpg",
+    "shortDescription": "A light and tangy Assamese fish curry known for its refreshing sourness.",
+    "longDescription": "Masor Tenga is a signature Assamese dish famous for its lightness and tangy, refreshing taste. Cooked with tomatoes, lemon or dried mangosteen, this fish curry is gentle on spices and celebrates the natural flavour of freshwater fish. It is a regular summer lunch staple across Assam.",
+    "ingredients": [
+      "500g Rohu or Catla fish",
+      "2 tomatoes sliced",
+      "1 tbsp mustard oil",
+      "½ tsp turmeric",
+      "1 tsp fenugreek seeds",
+      "2 green chillies",
+      "Salt to taste",
+      "Fresh coriander"
+    ],
+    "steps": [
+      "Marinate fish with salt and turmeric.",
+      "Shallow-fry the fish lightly in mustard oil.",
+      "In the same oil, add fenugreek seeds.",
+      "Add tomatoes and cook until soft.",
+      "Pour water to form a light curry base.",
+      "Add fried fish and simmer for 5–7 minutes.",
+      "Finish with green chillies and coriander."
+    ],
+    "seoKeywords": ["masor tenga recipe", "Assamese fish curry", "tangy fish curry"],
+    "specialNotes": "Kaji nemu (Assam lemon) gives the most authentic sourness."
+  },
+
+  {
+    "slug": "litti-chokha",
+    "name": "Litti Chokha",
+    "state": "bihar",
+    "difficulty": "Medium",
+    "time": "40 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/littichoka.jpg",
+    "shortDescription": "The iconic Bihari roasted wheat balls filled with sattu, served with smoky chokha.",
+    "longDescription": "Litti Chokha is Bihar’s rustic and soulful dish. The litti—whole wheat dough stuffed with sattu—has a smoky aroma when traditionally roasted over charcoal. Chokha, a mix of roasted brinjal, tomatoes and potatoes, brings depth and rustic charm.",
+    "ingredients": [
+      "2 cups wheat flour",
+      "1 cup sattu (roasted gram flour)",
+      "2 tbsp mustard oil",
+      "1 onion finely chopped",
+      "1 green chilli",
+      "½ inch ginger",
+      "Salt to taste",
+      "Brinjal, tomatoes and potatoes for chokha"
+    ],
+    "steps": [
+      "Prepare wheat flour dough and keep aside.",
+      "Mix sattu with mustard oil, onion, green chilli and salt.",
+      "Stuff dough balls with sattu filling.",
+      "Roast litti on tawa or oven until golden.",
+      "For chokha, roast brinjal, tomatoes and potatoes.",
+      "Mash with salt, mustard oil and green chillies.",
+      "Serve litti with smoky chokha."
+    ],
+    "seoKeywords": ["litti chokha recipe", "Bihar sattu recipes", "rustic roasted litti"],
+    "specialNotes": "Roasting over charcoal gives the best authentic flavour."
+  },
+
+  {
+    "slug": "vada-pav",
+    "name": "Vada Pav",
+    "state": "maharashtra",
+    "difficulty": "Easy",
+    "time": "15 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/vadapav.jpg",
+    "shortDescription": "Mumbai’s beloved street snack made with spicy potato dumplings and pav bread.",
+    "longDescription": "Vada Pav is Mumbai’s most iconic street food. A spicy potato vada dipped in gram flour batter is deep-fried and sandwiched between pav, served with garlic chutney and fried green chillies. It is simple, filling and addictive.",
+    "ingredients": [
+      "3 boiled potatoes",
+      "1 cup gram flour",
+      "2 green chillies",
+      "Curry leaves",
+      "Red garlic chutney",
+      "Turmeric and salt",
+      "Oil for frying",
+      "4 pav buns"
+    ],
+    "steps": [
+      "Mash potatoes with turmeric, salt, chillies and curry leaves.",
+      "Shape into balls.",
+      "Prepare gram flour batter with water and salt.",
+      "Dip potato balls and deep-fry until golden.",
+      "Toast pav lightly with butter.",
+      "Assemble with garlic chutney and fried chilli."
+    ],
+    "seoKeywords": ["vada pav Mumbai", "batata vada recipe", "Maharashtra snacks"],
+    "specialNotes": "Dry garlic chutney is what makes it truly Mumbai-style."
+  },
+
+  {
+    "slug": "appam-stew",
+    "name": "Appam with Veg Stew",
+    "state": "kerala",
+    "difficulty": "Easy",
+    "time": "25 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/appam.jpg",
+    "shortDescription": "Soft Kerala appams paired with creamy coconut vegetable stew.",
+    "longDescription": "Appam and vegetable stew form one of Kerala’s most loved breakfast combinations. Appam has a soft, spongy centre with crisp lace-like edges. The stew is mild, fragrant and cooked in coconut milk with warm spices.",
+    "ingredients": [
+      "Appam batter",
+      "1 cup coconut milk",
+      "Carrots, beans, potatoes",
+      "Whole spices (cloves, cinnamon)",
+      "Green chillies",
+      "Curry leaves",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Cook vegetables in a little water.",
+      "Add coconut milk and spices.",
+      "Simmer without boiling.",
+      "Heat appam pan and swirl batter.",
+      "Cook covered until soft.",
+      "Serve hot with stew."
+    ],
+    "seoKeywords": ["appam recipe Kerala", "vegetable stew", "Kerala breakfast"],
+    "specialNotes": "Coconut milk should never be boiled to avoid curdling."
+  },
+
+  {
+    "slug": "hyderabadi-biryani",
+    "name": "Hyderabadi Biryani",
+    "state": "telangana",
+    "difficulty": "Hard",
+    "time": "1 hr",
+    "type": "Non-Veg",
+    "image": "/recipes/biryani.jpg",
+    "shortDescription": "The royal layered dum biryani from Hyderabad, aromatic and rich.",
+    "longDescription": "Hyderabadi biryani is one of India’s most famous dishes. Raw marinated meat is layered with fragrant half-cooked rice, fried onions, saffron and ghee, then cooked slowly using the dum method. The flavours are deep, rich and irresistibly aromatic.",
+    "ingredients": [
+      "1 kg chicken/mutton",
+      "2 cups basmati rice",
+      "Fried onions",
+      "Yogurt – 1 cup",
+      "Mint and coriander",
+      "Saffron milk",
+      "Whole spices",
+      "Ginger-garlic paste",
+      "Ghee"
+    ],
+    "steps": [
+      "Marinate meat with yogurt, spices, fried onions and herbs.",
+      "Par-boil rice with whole spices.",
+      "Layer meat and rice alternately.",
+      "Top with saffron milk and ghee.",
+      "Seal with dough and cook on low flame (dum).",
+      "Rest for 10 minutes before serving."
+    ],
+    "seoKeywords": ["Hyderabadi dum biryani", "Hyderabad biryani chicken", "royal biryani"],
+    "specialNotes": "Traditional dum is done using charcoal heat from above and below."
+  },
+
+  {
+    "slug": "rasgulla",
+    "name": "Soft Bengali Rasgulla",
+    "state": "westbengal",
+    "difficulty": "Medium",
+    "time": "45 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/rasagulla.jpg",
+    "shortDescription": "Spongy cottage cheese balls soaked in sugar syrup from Bengal.",
+    "longDescription": "Rasgulla is Bengal’s iconic sweet, made from fresh chhena that is kneaded, shaped and boiled in light sugar syrup. Its airy texture and sweetness make it one of India’s most cherished desserts.",
+    "ingredients": [
+      "1 litre full-fat milk",
+      "1 tbsp lemon juice",
+      "1 cup sugar",
+      "Cardamom",
+      "Water",
+      "Ice cubes"
+    ],
+    "steps": [
+      "Boil milk and curdle using lemon juice.",
+      "Wash and drain chhena.",
+      "Knead until smooth.",
+      "Shape into small balls.",
+      "Boil sugar syrup and add the balls.",
+      "Cook covered for 12–15 minutes.",
+      "Rest in syrup before serving."
+    ],
+    "seoKeywords": ["rasgulla recipe", "Bengali sweets", "rasogolla chhena"],
+    "specialNotes": "Chhena must be kneaded till smooth for soft rasgullas."
+  },
+
+  {
+    "slug": "dosa",
+    "name": "Crispy Masala Dosa",
+    "state": "tamil-nadu",
+    "difficulty": "Medium",
+    "time": "30 mins",
+    "type": "Vegetarian",
+    "image": "/recipes/dosa.jpg",
+    "shortDescription": "Classic crispy dosa filled with spiced potato masala.",
+    "longDescription": "Masala dosa is a beloved South Indian dish made from fermented batter and served with a fragrant potato filling. Crispy, golden and delicious, it is eaten across India for breakfast or dinner.",
+    "ingredients": [
+      "Dosa batter",
+      "Boiled potatoes",
+      "Onions",
+      "Mustard seeds",
+      "Chana dal",
+      "Turmeric",
+      "Green chillies",
+      "Salt"
+    ],
+    "steps": [
+      "Prepare potato masala by frying mustard, chana dal and onions.",
+      "Add potatoes, turmeric and chillies.",
+      "Spread dosa batter on hot tawa.",
+      "Drizzle oil around edges.",
+      "Place masala in centre and fold dosa.",
+      "Serve hot with chutney and sambar."
+    ],
+    "seoKeywords": ["masala dosa recipe", "South Indian dishes", "Tamil Nadu dosa"],
+    "specialNotes": "Batter must be well-fermented for crisp dosas."
+  }
+]
